@@ -1,10 +1,10 @@
 async function setup() {
   // put setup code here
-  height = 1000;
-  width = 1500;
-  createCanvas(width, height);
+  height = 400;
+  width = 300;
+  let canvas = createCanvas(width, height);
   //platBones = await loadImage("assets/platBones.png");
-  //platSkin =  await loadImage("assets/platSkin.png");
+  platSkin =  await loadImage("assets/platSkin.png");
   // platFlesh = loadImage("assets/platFlesh.png");
   // armaBones = loadImage("assets/armaBones.png");
   // armaSkin = loadImage("assets/armaSkin.png");
@@ -17,18 +17,13 @@ async function setup() {
  
  function draw() {
    // put drawing code here
-   circle(20,20,20);
+   circle(0,0,100);
  }
 
  function resetScreen(){
     background(100);
     imageMode(CENTER);
-    //get the selected images to load from selected
-    // add all to an array, set those to true or false and remove once they've been added?
-    // for (let i = 0; i < layers.length; i++){
-    //   if (layers[i]){
-    //     image(layerNames[i], width, height);
-    //   }
+    image(platSkin, width/2, height/2, platSkin.width, platSkin.height);
 
  }
 

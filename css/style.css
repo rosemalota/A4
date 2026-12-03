@@ -13,5 +13,5 @@ body {
   justify-content: center;
 }
 canvas {
-  display: flex;
+  display: block;
 }
