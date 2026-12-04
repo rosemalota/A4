@@ -29,17 +29,10 @@
        e.g. from the CDN link at https://p5js.org/download/ -->
   <script src="sketch.js">
     console.log("sketch.js loaded");
-            document.getElementById("generatePattern").addEventListener("click", () => {
-                console.log("Button clicked");
-                let shapeOne = document.getElementById("shapeOne").value;
-                let shapeTwo = document.getElementById("shapeTwo").value;
-                let colour = document.getElementById("colour").value;
-                let chaosScale = document.getElementById("chaosScale").value;
+     // Call the function to generate the pattern with the selected options
+    sketch.draw();
+    console.log("draw");
 
-                // Call the function to generate the pattern with the selected options
-                sketch.draw();
-                console.log("draw");
-            });
   </script>
 </body>
 </html>
