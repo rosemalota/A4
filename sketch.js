@@ -24,13 +24,8 @@ async function setup() {
   beak = new ListenerCircle(250, 350, 100, "beak", "smile");
   belly = new ListenerCircle(400, 300, 100, "belly", "soft");
   skinInteractions = [belly, fin, beak];
-}
- 
- function draw() {
-   
-    
+  }
 
- }
 
  function resetScreen(){
     background(100);
@@ -42,22 +37,19 @@ async function setup() {
     textSize(25);
     fill(255);
     text(currentText, 30, 530);
-    
-
- }
+  }
 
  function mouseMoved(){
     for (let interaction of skinInteractions) {
       interaction.onHover(mouseX, mouseY);
     }
- }
+  }
 
  function mousePressed(){
     for (let interaction of skinInteractions) {
       interaction.onClick(mouseX, mouseY);
-    }
-    
- }
+    }   
+  }
 
   class ListenerCircle{
 
@@ -67,8 +59,6 @@ async function setup() {
       this.r = r;
       this.name = name;
       this.fact = fact;
-
-      circle(this.x, this.y, this.r);
     }
 
     onClick(x, y) {
@@ -81,9 +71,6 @@ async function setup() {
          resetScreen();
          currentText = this.fact;
          text(currentText, 30, 530);
-         
-
-         //the stuff that should happen when a part of the asset w/ a memo is clicked
        }
     }
 
@@ -94,13 +81,10 @@ async function setup() {
       circle (this.x, this.y, this.r);
     }
 
-    
-
     onHover(x, y) {
       let d = dist(x, y, this.x, this.y);
       if (d < this.r - 20) {
         resetScreen();
-        //the stuff that should happen when a part of the asset w/ a memo is hovered over
         this.draw();
       }
     
