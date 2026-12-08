@@ -9,6 +9,7 @@ async function setup() {
   // put setup code here
   
   createCanvas(width, height);
+<<<<<<< HEAD
   platBones = await loadImage("assets/platypusBone.png");
   platSkin =  await loadImage("assets/Platypus.png");
   // platFlesh = loadImage("assets/platFlesh.png");
@@ -17,6 +18,10 @@ async function setup() {
   // armaFlesh = loadImage("assets/armaFlesh.png");
   //let layers = [false, true, false, false, false, false];
   //const layerNames = ["platBones", "platSkin", "platFlesh", "armaBones", "armaSkin", "armaFlesh"];
+=======
+  //platBones = await loadImage("assets/platBones.png");
+  platSkin =  await loadImage("assets/platSkin.png");
+>>>>>>> 0b7c4b2d6fe753c860f0ca24885eecf5a0a4d1b9
   resetScreen();
   console.log("setup complete");
   
