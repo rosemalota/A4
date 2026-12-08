@@ -6,8 +6,6 @@ let currentText = "";
 
 
 async function setup() {
-  // put setup code here
-  
   createCanvas(width, height);
 <<<<<<< HEAD
   platBones = await loadImage("assets/platypusBone.png");
@@ -33,7 +31,6 @@ async function setup() {
   const image = index.document.getElementById("platypusDropdown").value;
   debug.log(image);
   }
-
 
  function resetScreen(){
     background(120);
