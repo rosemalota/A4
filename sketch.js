@@ -6,17 +6,9 @@ let currentText = "";
 
 
 async function setup() {
-  // put setup code here
-  
   createCanvas(width, height);
   //platBones = await loadImage("assets/platBones.png");
   platSkin =  await loadImage("assets/platSkin.png");
-  // platFlesh = loadImage("assets/platFlesh.png");
-  // armaBones = loadImage("assets/armaBones.png");
-  // armaSkin = loadImage("assets/armaSkin.png");
-  // armaFlesh = loadImage("assets/armaFlesh.png");
-  //let layers = [false, true, false, false, false, false];
-  //const layerNames = ["platBones", "platSkin", "platFlesh", "armaBones", "armaSkin", "armaFlesh"];
   resetScreen();
   console.log("setup complete");
   
@@ -25,7 +17,6 @@ async function setup() {
   belly = new ListenerCircle(400, 300, 100, "belly", "soft");
   skinInteractions = [belly, fin, beak];
   }
-
 
  function resetScreen(){
     background(100);
