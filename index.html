@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Animal Explorer</title>
+  <title>Platypus Education Game</title>
   <style>
     body { max-width: 820px; margin: 30px auto; padding: 0 20px; font: 18px/1.5 Arial, sans-serif; background: #f6f3e9; color: #A1081E;display: flex; justify-content:center;}
         h1 { font-size: 30px; }
@@ -12,15 +12,23 @@
         input[type=checkbox] { width: 18px; height: 18px; }
         label { display: inline-block;  margin: 0 14px 12px 0; }
         canvas { display: block; max-width: 100%; height: auto !important; }
-        #drawing { max-width: 800px; background: #f6ecd1; }
+        #drawing { max-width: 1000x; background: #f6ecd1; }
         #status { min-height: 1.5em; }
         .small { font-size: 14px; }
         :focus-visible { outline: 3px solid #a56512; outline-offset: 3px; }
   </style>
 </head>
   <body>  
-    <h1> Explore the platypus!</h1>
-  <script src="../p5.min.js"></script>
+    <h1> A Platypus?</h1>
+    <p>The platpus is one of the most fascinating and complex mammals on the planet. Hover over the platypus to make information circles appear and then click on them to learn more.</p>
+    <p>The other button? Don't... don't worry about that.</p>
+  <label for="platypusDropdown">Explore Layers</label>
+
+  <select id="platypusDropdown">
+    <option value="skinPlatypus">Skin</option>
+    <option value="bonesPlatypus">Bones</option>
+  </select>  
+    <script src="../p5.min.js"></script>
   <!-- p5.sound is a separate library. To use it, add a script tag for it,
        e.g. from the CDN link at https://p5js.org/download/ -->
   <script src="sketch.js">
@@ -29,6 +37,8 @@
     sketch.draw();
     console.log("draw");
 
+ 
   </script>
+
 </body>
 </html>
