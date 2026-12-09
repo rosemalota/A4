@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Platypus Education Game</title>
   <style>
-    body { max-width: 820px; margin: 30px auto; padding: 0 20px; font: 18px/1.5 Arial, sans-serif; background: #f6f3e9; color: #A1081E;display: flex; justify-content:center;}
+    body { max-width: 820px; margin: 30px auto; padding: 0 20px; font: 18px/1.5 Arial, sans-serif; background: #f6f3e9; color: #A1081E;display: flex; flex-direction: column; justify-content:center;}
         h1 { font-size: 30px; }
         input[type=number] { width: 70px; }
         input[type=checkbox] { width: 18px; height: 18px; }
@@ -29,8 +29,14 @@
     <option value="platBones">Bones</option>
   </select>  
   
-  <input type="checkbox" id="box1" unchecked>
-         <label for="box1"> Make Him Blue</label>
+  <audio id="agentMusic" loop>
+    <source src="assets/Perry.mp3" type="audio/mpeg">
+  </audio>
+
+  <label>
+    <input type="checkbox" id="musicCheck">
+    Agent Mode
+</label>
     <script src="../p5.min.js"></script>
   <!-- p5.sound is a separate library. To use it, add a script tag for it,
        e.g. from the CDN link at https://p5js.org/download/ -->
@@ -39,8 +45,21 @@
      // Call the function to generate the pattern with the selected options
     sketch.draw();
     console.log("draw");
+  </script>
+  <script>
 
- 
+    const music = document.getElementById("agentMusic");
+    const musicCheck = document.getElementById("musicCheck");
+
+    musicCheck.addEventListener("change", function() {
+
+      if (musicCheck.checked) {
+        music.play();
+      } else {
+        music.pause();
+      }
+
+    });
   </script>
 
 </body>
