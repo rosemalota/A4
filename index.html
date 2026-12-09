@@ -12,7 +12,7 @@
         input[type=checkbox] { width: 18px; height: 18px; }
         label { display: inline-block;  margin: 0 14px 12px 0; }
         canvas { display: block; max-width: 100%; height: auto !important; }
-        #drawing { max-width: 1000x; background: #f6ecd1; }
+        #drawing { max-width: 1000px; background: #f6ecd1; }
         #status { min-height: 1.5em; }
         .small { font-size: 14px; }
         :focus-visible { outline: 3px solid #a56512; outline-offset: 3px; }
@@ -25,9 +25,12 @@
   <label for="platypusDropdown">Explore Layers</label>
 
   <select id="platypusDropdown">
-    <option value="skinPlatypus">Skin</option>
-    <option value="bonesPlatypus">Bones</option>
+    <option value="platSkin">Skin</option>
+    <option value="platBones">Bones</option>
   </select>  
+  
+  <input type="checkbox" id="box1" unchecked>
+         <label for="box1"> Make Him Blue</label>
     <script src="../p5.min.js"></script>
   <!-- p5.sound is a separate library. To use it, add a script tag for it,
        e.g. from the CDN link at https://p5js.org/download/ -->

@@ -7,8 +7,7 @@ let currentText = "";
 
 async function setup() {
   createCanvas(width, height);
-<<<<<<< HEAD
-  platBones = await loadImage("assets/platypusBone.png");
+  platBones = await loadImage("assets/platypusBone.jpg");
   platSkin =  await loadImage("assets/Platypus.png");
   // platFlesh = loadImage("assets/platFlesh.png");
   // armaBones = loadImage("assets/armaBones.png");
@@ -16,10 +15,6 @@ async function setup() {
   // armaFlesh = loadImage("assets/armaFlesh.png");
   //let layers = [false, true, false, false, false, false];
   //const layerNames = ["platBones", "platSkin", "platFlesh", "armaBones", "armaSkin", "armaFlesh"];
-=======
-  //platBones = await loadImage("assets/platBones.png");
-  platSkin =  await loadImage("assets/platSkin.png");
->>>>>>> 0b7c4b2d6fe753c860f0ca24885eecf5a0a4d1b9
   resetScreen();
   console.log("setup complete");
   
@@ -28,7 +23,7 @@ async function setup() {
   belly = new ListenerCircle(400, 300, 100, "belly", "Platypuses are one of the most densely furred animals on earth. \nTheir fur is waterproof and biofluorescent, meaning it glows cyan \n and green when under ultraviolet light. This may serve as camouflage \nin low lighting for UV sensitive predators.");
   skinInteractions = [belly, fin, beak];
 
-  const image = index.document.getElementById("platypusDropdown").value;
+  const image = document.getElementById("platypusDropdown").value;
   debug.log(image);
   }
 
