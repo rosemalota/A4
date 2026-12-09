@@ -31,6 +31,11 @@ async function setup() {
   beak = new ListenerCircle(730, 260, 100, "beak", "The platypus has a beak that assists with bottom feeding. \nThey scoop up insects and larvae, shellfish, and worms \nin their bill and store it in cheek pouches.");
   belly = new ListenerCircle(400, 300, 100, "belly", "Platypuses are one of the most densely furred animals on earth. \nTheir fur is waterproof and biofluorescent, meaning it glows cyan \n and green when under ultraviolet light. This may serve as camouflage \nin low lighting for UV sensitive predators.");
   skinInteractions = [belly, fin, beak];
+
+  flipper = new ListenerCircle(450, 300, 100, "flipper", "The platypus has short legs that splay away from the body \nmaking efficient swimmers though they have a hard time walking. \nThey can swim and travel about a meter per second but use 30% more energy \nwhen walking in comparison.");
+  teeth = new ListenerCircle(150, 300, 100, "teeth", "Adult platypuses lack teeth and instead have heavily keratinised food-grinding pads.\n This combined with the gravel they pick up from bottom feeding\n help them to break down food faster.");
+  bones = new ListenerCircle(500, 100, 100, "bones", "The skeleton of a platypus is denser than typical mammals. \nThe bones show Osteosclerosis which helps reduce buoyancy\n and assists with swimming.");
+  boneInteractions = [flipper, teeth, bones];
   selectedLayer = document.getElementById("platypusDropdown").value;
   }
 
@@ -52,15 +57,29 @@ async function setup() {
   }
 
  function mouseMoved(){
-    for (let interaction of skinInteractions) {
-      interaction.onHover(mouseX, mouseY);
+    if(selectedLayer === "platSkin"){
+      for (let interaction of skinInteractions) {
+        interaction.onHover(mouseX, mouseY);
+      }
     }
-  }
+    if(selectedLayer === "platBones"){
+      for (let interaction of boneInteractions) {
+        interaction.onHover(mouseX, mouseY);
+      }
+    }
+ }
  function mousePressed(){
-    for (let interaction of skinInteractions) {
-      interaction.onClick(mouseX, mouseY);
-    }   
-  }
+    if(selectedLayer === "platSkin"){
+      for (let interaction of skinInteractions) {
+        interaction.onClick(mouseX, mouseY);
+      }   
+    }
+    if(selectedLayer === "platBones"){
+      for (let interaction of boneInteractions) {
+        interaction.onClick(mouseX, mouseY);
+      }
+    }
+ }
 
   class ListenerCircle{
 
